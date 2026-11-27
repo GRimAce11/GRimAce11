@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/GRimAce11?tab=repositories"><img alt="Swift" src="https://img.shields.io/badge/Swift-6.0-F05138?style=flat-square&logo=swift&logoColor=white&labelColor=1c1c1e" /></a>
-  <img alt="Platforms" src="https://img.shields.io/badge/iOS%20·%20macOS%20·%20visionOS-2F9BE3?style=flat-square&logo=apple&logoColor=white&labelColor=1c1c1e" />
+  <img alt="iOS, macOS, visionOS, watchOS, tvOS" src="https://img.shields.io/badge/iOS%20·%20macOS%20·%20visionOS%20·%20watchOS%20·%20tvOS-2F9BE3?style=flat-square&logo=apple&logoColor=white&labelColor=1c1c1e" />
   <img alt="License" src="https://img.shields.io/badge/License-MIT-32D74B?style=flat-square&labelColor=1c1c1e" />
 </p>
 
@@ -18,13 +18,13 @@ I build focused Swift packages — each one solves a single problem properly, sh
 
 <a href="https://github.com/GRimAce11/WaveformKit/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/GRimAce11/WaveformKit?style=flat-square&labelColor=1c1c1e&color=5E5CE6" /></a> <a href="https://github.com/GRimAce11/WaveformKit/releases"><img alt="Release" src="https://img.shields.io/github/v/release/GRimAce11/WaveformKit?style=flat-square&labelColor=1c1c1e&color=2F9BE3" /></a>
 
-Decoding, disk caching, realtime FFT, pinch-to-zoom, markers, VoiceOver. Zero dependencies, Swift 6, zero-allocation audio callbacks.
+Play, scrub, zoom, mark up and select. Decoding, caching, live FFT and Metal rendering — on iOS, macOS, visionOS, watchOS and tvOS. Zero dependencies, Swift 6.
 
-### [Keel](https://github.com/GRimAce11/Keel) — Create and maintain iOS projects from the terminal
+### [Keel](https://github.com/GRimAce11/Keel) — Understand an iOS codebase you didn't write
 
 <a href="https://github.com/GRimAce11/Keel/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/GRimAce11/Keel?style=flat-square&labelColor=1c1c1e&color=5E5CE6" /></a> <a href="https://github.com/GRimAce11/Keel/releases"><img alt="Release" src="https://img.shields.io/github/v/release/GRimAce11/Keel?style=flat-square&labelColor=1c1c1e&color=2F9BE3" /></a>
 
-Swift 6 / SwiftUI project generator with optional AI analysis. Installable via Homebrew.
+Architecture, dependency graphs and the rules a project breaks — with the file and line behind every claim. Offline, AI optional. `brew install GRimAce11/tap/keel`
 
 ### [MarqueeKit](https://github.com/GRimAce11/MarqueeKit) — Scrolling text and content for SwiftUI and UIKit
 
@@ -44,7 +44,7 @@ Smart overflow detection — it works out whether scrolling is needed. Adaptive 
 
 ## How I work
 
-- **Documentation is part of the deliverable.** Every package ships a README that explains the *why*, not just the API surface. WaveformKit adds a DocC catalogue hosted on Swift Package Index.
+- **Documentation is part of the deliverable.** Every package ships a README that explains the *why*, not just the API surface. WaveformKit and Hoist add DocC documentation hosted on Swift Package Index.
 - **CI gates everything.** Builds run warnings-as-errors under the Swift 6 language mode, across every platform the package claims to support.
 - **Known limitations are written down.** If something is not supported, it says so in the README rather than surprising you at integration time.
 
