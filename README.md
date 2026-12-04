@@ -52,4 +52,5 @@ Smart overflow detection — it works out whether scrolling is needed. Adaptive 
 
 <p>
   <a href="https://swiftpackageindex.com/GRimAce11"><img alt="Swift Package Index" src="https://img.shields.io/badge/Swift%20Package%20Index-GRimAce11-F05138?style=flat-square&labelColor=1c1c1e" /></a>
+  <a href="https://buymeacoffee.com/chethannayak"><img alt="Buy Me a Coffee" src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-FFDD00?style=flat-square&logo=buymeacoffee&logoColor=black" /></a>
 </p>
